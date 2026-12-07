@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use VAC (Vate Annotated Corpus of Zazaki) in your research, please cite it using the metadata below."
+title: "vacorpus.com: Vate Annotated Corpus of Zazaki (VAC)"
+version: "2.5.2-beta"
+date-released: 2026-12-06
+url: "https://vacorpus.com"
+license: CC-BY-NC-4.0
+authors:
+  - family-names: "Yildizhan"
+    given-names: "Veysel"
+    title: "Dr."
+    email: "vyildizhan@outlook.com"
+    orcid: "https://orcid.org/0000-0002-0419-2789"
+keywords:
+  - Zazaki
+  - Kirmancki
+  - Kirdki
+  - Dimilki
+  - annotated corpus
+  - Universal Dependencies
+  - Vate
+  - Newepel
+  - linguistics

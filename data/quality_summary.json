@@ -1,0 +1,326 @@
+{
+  "tarih": "2026-11-17T22:46:45.859Z",
+  "cumle": 721,
+  "token": 9185,
+  "dogruluk": 94.33,
+  "dogruluk_temsili": 91.56,
+  "dogruluk_sinama": 87.84,
+  "sinama_cumle": 107,
+  "sinama_token": 1406,
+  "sinama_guven": 1.71,
+  "sinama_bolum": "sinama / temsili / parti 5",
+  "dogruluk_sinama_tum": 88.25,
+  "sinama_tum_token": 2748,
+  "bolumler": [
+    {
+      "bolum": "egitim / hedefli",
+      "cumle": 304,
+      "token": 3917,
+      "dogruluk": 99.64,
+      "guven": 0.19
+    },
+    {
+      "bolum": "egitim / temsili",
+      "cumle": 99,
+      "token": 1148,
+      "dogruluk": 99.48,
+      "guven": 0.42
+    },
+    {
+      "bolum": "sinama / hedefli",
+      "cumle": 96,
+      "token": 1372,
+      "dogruluk": 87.03,
+      "guven": 1.78
+    },
+    {
+      "bolum": "sinama / temsili / parti 2",
+      "cumle": 115,
+      "token": 1342,
+      "dogruluk": 88.67,
+      "guven": 1.7
+    },
+    {
+      "bolum": "sinama / temsili / parti 5",
+      "cumle": 107,
+      "token": 1406,
+      "dogruluk": 87.84,
+      "guven": 1.71
+    },
+    {
+      "bolum": "sinama / temsili",
+      "cumle": 222,
+      "token": 2748,
+      "dogruluk": 88.25,
+      "guven": 1.2
+    }
+  ],
+  "katmanlar": [
+    {
+      "katman": "temsili",
+      "cumle": 321,
+      "token": 3896,
+      "dogruluk": 91.56,
+      "x_token": 1
+    },
+    {
+      "katman": "adj",
+      "cumle": 48,
+      "token": 793,
+      "dogruluk": 95.33,
+      "x_token": 0
+    },
+    {
+      "katman": "propn",
+      "cumle": 42,
+      "token": 681,
+      "dogruluk": 97.36,
+      "x_token": 1
+    },
+    {
+      "katman": "tur",
+      "cumle": 37,
+      "token": 502,
+      "dogruluk": 97.21,
+      "x_token": 0
+    },
+    {
+      "katman": "num",
+      "cumle": 41,
+      "token": 620,
+      "dogruluk": 95.16,
+      "x_token": 0
+    },
+    {
+      "katman": "part",
+      "cumle": 34,
+      "token": 509,
+      "dogruluk": 96.07,
+      "x_token": 0
+    },
+    {
+      "katman": "intj",
+      "cumle": 21,
+      "token": 275,
+      "dogruluk": 93.82,
+      "x_token": 0
+    },
+    {
+      "katman": "kapali",
+      "cumle": 79,
+      "token": 865,
+      "dogruluk": 93.99,
+      "x_token": 0
+    },
+    {
+      "katman": "aktif",
+      "cumle": 98,
+      "token": 1044,
+      "dogruluk": 99.62,
+      "x_token": 0
+    }
+  ],
+  "x_token": 2,
+  "kismi_bolumler": [
+    {
+      "bolum": "egitim / hedefli",
+      "cumle": 89,
+      "token": 1100,
+      "dogruluk": 98.91
+    },
+    {
+      "bolum": "egitim / temsili",
+      "cumle": 52,
+      "token": 655,
+      "dogruluk": 99.39
+    },
+    {
+      "bolum": "sinama / hedefli",
+      "cumle": 32,
+      "token": 440,
+      "dogruluk": 87.73
+    },
+    {
+      "bolum": "sinama / temsili",
+      "cumle": 67,
+      "token": 761,
+      "dogruluk": 86.2
+    }
+  ],
+  "kaynaklar": [
+    {
+      "kaynak": "MODEL",
+      "token": 9185,
+      "dogru": 8664,
+      "oran": 94.3
+    }
+  ],
+  "hatalar": [
+    {
+      "hata": "ADJ -> NOUN",
+      "n": 43
+    },
+    {
+      "hata": "VERB -> NOUN",
+      "n": 37
+    },
+    {
+      "hata": "ADV -> NOUN",
+      "n": 30
+    },
+    {
+      "hata": "ADP -> NOUN",
+      "n": 23
+    },
+    {
+      "hata": "NOUN -> VERB",
+      "n": 23
+    },
+    {
+      "hata": "AUX -> VERB",
+      "n": 21
+    },
+    {
+      "hata": "DET -> PRON",
+      "n": 20
+    },
+    {
+      "hata": "NOUN -> ADJ",
+      "n": 20
+    },
+    {
+      "hata": "ADV -> ADJ",
+      "n": 18
+    },
+    {
+      "hata": "PROPN -> NOUN",
+      "n": 17
+    },
+    {
+      "hata": "VERB -> AUX",
+      "n": 17
+    },
+    {
+      "hata": "ADP -> PRON",
+      "n": 14
+    },
+    {
+      "hata": "PRON -> DET",
+      "n": 13
+    },
+    {
+      "hata": "NOUN -> PROPN",
+      "n": 13
+    },
+    {
+      "hata": "ADV -> ADP",
+      "n": 12
+    }
+  ],
+  "model": {
+    "egitim_cumle": 80968,
+    "sinama_cumle": 2995,
+    "gumus_upos": 87.77,
+    "gumus_feats": 97.89,
+    "altin_upos": 87.73,
+    "altin_feats": null,
+    "gelistirme_upos": null,
+    "gelistirme_cumle": 0,
+    "hat_upos": null,
+    "buyuk": true,
+    "kisit_uyumlu": true,
+    "kucuk_propn_yok": true,
+    "altin_egitim_cumle": 602,
+    "suzgecli": true,
+    "altin_cumle": 1067,
+    "altin_kat": 40,
+    "devir": 6,
+    "tarih": "2026-11-13T01:32:10.078Z",
+    "altin_kaynak": "public/kalite.json dogruluk_sinama (sinama / temsili / parti 5)",
+    "altin_tarih": "2026-11-17T19:36:00.206Z"
+  },
+  "upos": [
+    {
+      "upos": "NOUN",
+      "n": 1403106
+    },
+    {
+      "upos": "PUNCT",
+      "n": 996166
+    },
+    {
+      "upos": "VERB",
+      "n": 734659
+    },
+    {
+      "upos": "PRON",
+      "n": 593316
+    },
+    {
+      "upos": "ADP",
+      "n": 519655
+    },
+    {
+      "upos": "PROPN",
+      "n": 316697
+    },
+    {
+      "upos": "ADV",
+      "n": 271528
+    },
+    {
+      "upos": "ADJ",
+      "n": 172828
+    },
+    {
+      "upos": "CCONJ",
+      "n": 171905
+    },
+    {
+      "upos": "AUX",
+      "n": 170704
+    },
+    {
+      "upos": "DET",
+      "n": 143999
+    },
+    {
+      "upos": "SCONJ",
+      "n": 115320
+    },
+    {
+      "upos": "NUM",
+      "n": 81063
+    },
+    {
+      "upos": "INTJ",
+      "n": 19197
+    },
+    {
+      "upos": "PART",
+      "n": 10475
+    },
+    {
+      "upos": "X",
+      "n": 1574
+    }
+  ],
+  "kaynak_dagilimi": [
+    {
+      "kaynak": "MODEL",
+      "n": 5707849
+    },
+    {
+      "kaynak": "GOLD",
+      "n": 12099
+    },
+    {
+      "kaynak": "MANUAL",
+      "n": 2237
+    },
+    {
+      "kaynak": "AUTO",
+      "n": 7
+    }
+  ]
+}

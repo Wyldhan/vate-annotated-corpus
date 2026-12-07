@@ -1,0 +1,29 @@
+{
+  "title": "vacorpus.com: Vate Annotated Corpus of Zazaki (VAC) — Metadata & Quality Benchmarks",
+  "upload_type": "dataset",
+  "description": "Bibliographic catalog (4,536 documents across Kovara Vate, Newepel 1-100, and books), Universal Dependencies v2 annotation guidelines, and gold-standard evaluation benchmarks for the Vate Annotated Corpus of Zazaki (v2.5.2-beta, 6,642,494 tokens).",
+  "creators": [
+    {
+      "name": "Yildizhan, Veysel",
+      "orcid": "0000-0002-0419-2789"
+    }
+  ],
+  "language": "zza",
+  "license": "cc-by-nc-4.0",
+  "version": "2.5.2-beta",
+  "keywords": [
+    "Zazaki",
+    "Kirmancki",
+    "Universal Dependencies",
+    "Corpus Linguistics",
+    "Vate",
+    "Newepel"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://vacorpus.com",
+      "relation": "isSupplementTo",
+      "resource_type": "dataset"
+    }
+  ]
+}
